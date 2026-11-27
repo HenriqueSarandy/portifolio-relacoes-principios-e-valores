@@ -74,3 +74,5 @@ Ao organizar as evidências e refletir sobre cada encontro, o acadêmico terá a
 Reforço que o portfólio deverá ser construído AULA POR AULA, sem omitir nenhuma data prevista para a disciplina. Cada encontro deverá apresentar seu registro, suas evidências e a respectiva reflexão, observadas as orientações para ausências e aulas não realizadas.
 
 O que se espera não é um trabalho meramente formal, mas um registro verdadeiro, organizado e reflexivo da experiência de aprendizagem de cada acadêmico.
+
+E uma frase muito importante para esse portifolio é: "Escolhas selam destinos."
